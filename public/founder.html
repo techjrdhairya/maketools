@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Founder: Make</title>
+<meta name="claude:search" content="About-the-founder page for the Make family of web tools. It introduces Dhairya Agrawal and links to email, GitHub and the home page.">
+<meta name="description" content="Meet Dhairya Agrawal, founder of Make.">
+<meta property="og:title" content="Founder: Make">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22f%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%234f46e5%22/%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%237c3aed%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23db2777%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22120%22%20fill%3D%22url%28%23f%29%22/%3E%3Cpath%20d%3D%22M136%20372V150l120%20132%20120-132v222%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2244%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M388%2092l15%2035%2035%2015-35%2015-15%2035-15-35-35-15%2035-15z%22%20fill%3D%22%23fbbf24%22/%3E%3C/svg%3E">
+<script>
+try{var c=localStorage.getItem('make_theme');if(c==='dark'||(c!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}
+</script>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--page:#f8fafc;--surface:#fff;--border:#e2e8f0;--text:#0f172a;--muted:#64748b;--link:#4f46e5;--soft:#eef2ff;--softtext:#4338ca;color-scheme:light}
+.dark{--page:#020617;--surface:#0f172a;--border:#1e293b;--text:#f1f5f9;--muted:#94a3b8;--link:#a5b4fc;--soft:rgb(99 102 241/.16);--softtext:#a5b4fc;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--page);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+a:focus-visible,button:focus-visible{outline:2px solid #6366f1;outline-offset:2px}
+header.wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;letter-spacing:-.02em;color:inherit;text-decoration:none}
+.brand svg{width:36px;height:36px}
+.theme{display:flex;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:2px}
+.theme button{font:600 .75rem inherit;font-family:inherit;border:0;background:none;color:var(--muted);padding:7px 10px;border-radius:9px;cursor:pointer}
+.theme button[aria-pressed=true]{background:var(--soft);color:var(--softtext)}
+.hero{text-align:center;padding:56px 0 40px}
+h1{font-size:clamp(2.2rem,7vw,3.6rem);font-weight:800;letter-spacing:-.035em;line-height:1.1}
+h1 span{background:linear-gradient(135deg,#4f46e5,#7c3aed 55%,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:34rem;margin:16px auto 24px;font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:12px;font-weight:600;font-size:.9rem;text-decoration:none}
+.gradient{background:linear-gradient(135deg,#4f46e5,#7c3aed 55%,#db2777);color:#fff}
+.primary{background:#4f46e5;color:#fff}.primary:hover{background:#4338ca}
+.soon{border:1px dashed var(--border);color:var(--muted)}
+h2{font-size:1.4rem;font-weight:700;margin-bottom:16px}
+#tools{scroll-margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:14px;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;box-shadow:0 1px 2px rgb(15 23 42/.04)}
+.head{display:flex;align-items:center;gap:12px}
+.tile{width:48px;height:48px;flex:none}
+h3{font-size:1.15rem;font-weight:800;letter-spacing:-.02em}
+.card p{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin-bottom:auto}
+.chips li{background:var(--soft);color:var(--softtext);border-radius:99px;padding:2px 10px;font-size:.75rem;font-weight:600}
+footer.wrap{margin-top:56px;border-top:1px solid var(--border);padding:24px 0 32px;color:var(--muted);font-size:.85rem;text-align:center}
+footer a{color:var(--link);text-decoration:none;font-weight:600;margin:0 8px;display:inline-block}
+.founder{max-width:520px;margin:40px auto 0;text-align:center;align-items:center;padding:32px 24px}
+.avatar{width:88px;height:88px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#4f46e5,#7c3aed 55%,#db2777);color:#fff;font-weight:800;font-size:1.8rem}
+.founder h1{font-size:1.8rem}
+.founder .role{color:var(--link);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.outline{border:1px solid var(--border);color:var(--text)}
+.install{text-align:center;margin-top:32px}.install[hidden],.install [hidden]{display:none}.install button{border:0;font-family:inherit;cursor:pointer}.install p{color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="/"><svg class="" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs><rect width="512" height="512" rx="120" fill="url(#m)"/><path d="M136 372V150l120 132 120-132v222" stroke="#fff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M388 92l15 35 35 15-35 15-15 35-15-35-35-15 35-15z" fill="#fbbf24"/></svg>Make</a>
+<div class="theme" role="group" aria-label="Theme"><button data-t="system">Auto</button><button data-t="light">Light</button><button data-t="dark">Dark</button></div>
+</header>
+<main class="wrap">
+<section class="card founder">
+<div class="avatar" aria-hidden="true">DA</div>
+<div><h1>Dhairya Agrawal</h1><div class="role">Founder of Make</div></div>
+<p>I build Make, a family of small, fast and friendly tools for QR codes, file sharing, chatbots and file conversion.</p>
+<div class="actions">
+<a class="btn primary" href="mailto:techjr.dhairya@gmail.com">Email me</a>
+<a class="btn outline" href="https://github.com/techjrdhairya">GitHub</a>
+</div>
+<p>techjr.dhairya@gmail.com</p>
+<a class="btn outline" href="/">See the tools</a>
+</section>
+</main>
+<div class="install wrap" id="install" hidden><button class="btn primary" id="installBtn" type="button">Install app</button><p id="iosHint" hidden>To install: tap Share, then Add to Home Screen.</p></div>
+<script>
+(function(){
+if('serviceWorker' in navigator && location.protocol==='https:') navigator.serviceWorker.register('/sw.js').catch(function(){});
+var box=document.getElementById('install'),btn=document.getElementById('installBtn'),hint=document.getElementById('iosHint'),ev=null;
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone) return;
+if(/iphone|ipad|ipod/i.test(navigator.userAgent)){box.hidden=false;btn.hidden=true;hint.hidden=false}
+addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;box.hidden=false});
+btn.onclick=function(){if(!ev)return;ev.prompt();ev=null;box.hidden=true};
+addEventListener('appinstalled',function(){box.hidden=true});
+})();
+</script>
+<footer class="wrap">
+<div><a href="https://makeqr.web.app">MakeQR</a><a href="https://maketransfer.web.app">MakeTransfer</a><a href="https://makeai.web.app">MakeAI</a><a href="https://makeconvert.web.app">MakeConvert</a></div>
+<p><a href="/">Home</a></p>
+<p>© 2026 Make</p>
+</footer>
+<script>
+(function(){
+var mq=matchMedia('(prefers-color-scheme: dark)'),btns=document.querySelectorAll('.theme button'),choice='system';
+try{choice=localStorage.getItem('make_theme')||'system'}catch(e){}
+function apply(){
+var d=choice==='dark'||(choice==='system'&&mq.matches);
+document.documentElement.classList.toggle('dark',d);
+document.querySelector('meta[name=theme-color]').content=d?'#0b1020':'#4f46e5';
+btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===choice)})}
+btns.forEach(function(b){b.onclick=function(){choice=b.dataset.t;try{localStorage.setItem('make_theme',choice)}catch(e){}apply()}});
+if(mq.addEventListener)mq.addEventListener('change',apply);
+apply()})();
+</script>
+</body>
+</html>
